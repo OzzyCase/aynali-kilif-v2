@@ -1,3 +1,0 @@
-# Mara Lansman
-
-Ürün görselleri.
